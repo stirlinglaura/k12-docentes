@@ -17,6 +17,15 @@
     <name>K12 Docentes</name>
     <description>Sitio amigable para que maestras y maestros preparen sus clases de primaria</description>
 
+    <developers>
+        <developer>
+            <name>LST</name>
+            <roles>
+                <role>autora</role>
+            </roles>
+        </developer>
+    </developers>
+
     <properties>
         <java.version>21</java.version>
     </properties>

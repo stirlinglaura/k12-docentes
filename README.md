@@ -1,5 +1,7 @@
 # 🍎 Clases K12 · sitio para docentes de primaria
 
+Hecho por **LST**.
+
 Sitio web hecho con **Java 21 + Spring Boot 3.5 + Thymeleaf**. Muestra clases listas para usar
 (plan de 50 minutos, actividad, lectura para niños, diapositivas, ficha imprimible, lista de cotejo,
 accesibilidad y notas «Para revisar») y un **generador** que arma el texto para pedirle una clase nueva
@@ -95,4 +97,9 @@ plan gratuito borra los archivos en cada reinicio.
   (alineación con el programa de ANEP, definiciones, ejemplos locales, seguridad).
 - **Pendiente:** el proyecto no se compiló en el entorno donde se escribió (sin acceso a Maven Central);
   `mvn test` es el primer paso para validarlo.
+
+## 7. Autoría
+
+Proyecto creado por **LST**.
+
 MIT License
