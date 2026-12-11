@@ -62,6 +62,7 @@
             <button type="button" data-accion="copiar-prompt" data-destino="texto-prompt">📋 Copiar texto</button>
             <span class="estado" role="status" aria-live="polite" data-estado></span>
         </p>
+        <p class="aviso"><strong>Sugerencia:</strong> Pedile a la IA: «Pasame la clase y la ficha para imprimir en Word o PDF».</p>
         <p th:if="${@environment.getProperty('k12.guardado.habilitado') == 'true'}">¿Ya te gusta cómo quedó la clase? Escríbele <strong>guardar</strong> a tu
             asistente y lleva el resultado a <a th:href="@{/guardar}">Guardar clase</a>.</p>
     </section>

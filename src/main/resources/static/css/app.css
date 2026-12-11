@@ -21,15 +21,15 @@
 
 /* Modo alto contraste: se activa agregando la clase "alto-contraste" al <html> */
 html.alto-contraste {
-  --fondo: #000000;
-  --papel: #000000;
+  --fondo: #222222;   /* gris oscuro */
+  --papel: #222222;
   --tinta: #ffffff;
   --tinta-suave: #f1f5f9;
   --primario: #ffe600;
   --primario-oscuro: #ffffff;
-  --acento: #1e1e1e;
+  --acento: #333333;
   --borde: #ffffff;
-  --aviso: #1a1a1a;
+  --aviso: #333333;
 }
 html.alto-contraste .boton,
 html.alto-contraste button { color: #000; }
@@ -106,7 +106,7 @@ html.alto-contraste .heroe { border: 2px solid #fff; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; margin: 0.5rem 0; }
 .chips span { background: var(--acento); color: #1f2937; border-radius: 999px; padding: 0.1rem 0.7rem; font-size: 0.85rem; font-weight: 600; }
-html.alto-contraste .chips span { border: 1px solid #fff; color: #fff; background: #000; }
+html.alto-contraste .chips span { border: 1px solid #fff; color: #fff; background: #333; }
 
 .pasos li { margin: 0.6rem 0; }
 
@@ -134,7 +134,7 @@ html.alto-contraste .destacado { color: #fff; border: 2px solid #fff; }
 table { border-collapse: collapse; width: 100%; background: var(--papel); }
 th, td { border: 2px solid var(--borde); padding: 0.5rem; text-align: left; vertical-align: top; font-size: 0.9rem; }
 thead th { background: var(--acento); color: #1f2937; }
-html.alto-contraste thead th { background: #222; color: #fff; }
+html.alto-contraste thead th { background: #333; color: #fff; }
 .celda-marca { text-align: center; font-size: 1.4rem; }
 .solo-lectores { position: absolute; left: -9999px; }
 .nota { color: var(--tinta-suave); font-size: 0.9rem; }
