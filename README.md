@@ -2,6 +2,8 @@
 
 <sub>Hecho por Laura Stirling (LST)</sub>
 
+🌐 **Ver el sitio:** <https://k12-docentes-pvep.onrender.com>
+
 Sitio web hecho con **Java 21 + Spring Boot 3.5 + Thymeleaf**. Muestra clases listas para usar
 (plan de 50 minutos, actividad, lectura para niños, diapositivas, ficha imprimible, lista de cotejo,
 accesibilidad y notas «Para revisar») y un **generador** que arma el texto para pedirle una clase nueva
