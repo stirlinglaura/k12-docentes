@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza(${leccion.titulo})}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra}"></header>
+
+<main id="contenido" tabindex="-1">
+
+    <section class="encabezado-clase">
+        <p class="icono-grande" aria-hidden="true" th:text="${leccion.icono}">🌿</p>
+        <h1 th:text="${leccion.titulo}">Título</h1>
+        <p class="chips">
+            <span th:text="${leccion.asignatura}">Matemática</span>
+            <span th:text="${leccion.grado} + ' · ' + ${leccion.edad} + ' años'">3.º</span>
+            <span th:text="${leccion.duracionMin} + ' minutos'">50 minutos</span>
+        </p>
+        <p class="pregunta-guia"><strong>Pregunta guía:</strong> <span th:text="${leccion.preguntaGuia}"></span></p>
+        <div th:replace="~{fragmentos :: compartir(${leccion.titulo})}"></div>
+    </section>
+
+    <nav class="indice sin-imprimir" aria-label="Índice de la clase">
+        <a href="#objetivos">Objetivos</a>
+        <a href="#conceptos">Conceptos</a>
+        <a href="#plan">Plan</a>
+        <a href="#actividad">Actividad</a>
+        <a href="#lectura">Lectura</a>
+        <a href="#diapositivas">Diapositivas</a>
+        <a href="#ficha">Ficha</a>
+        <a href="#evaluacion">Evaluación</a>
+        <a href="#inclusion">Inclusión</a>
+        <a href="#notas">Notas</a>
+        <a href="#revisar">Para revisar</a>
+    </nav>
+
+    <section id="objetivos" aria-labelledby="h-objetivos">
+        <h2 id="h-objetivos">1. Objetivos de aprendizaje</h2>
+        <h3>Para la maestra o el maestro</h3>
+        <ul><li th:each="o : ${leccion.objetivosDocente}" th:text="${o}"></li></ul>
+        <h3>Para los niños</h3>
+        <p class="destacado" th:text="${leccion.objetivoEstudiante}"></p>
+        <h3>¿Cómo sé que lo logré?</h3>
+        <ul class="casillas"><li th:each="c : ${leccion.criteriosExito}" th:text="${c}"></li></ul>
+
+        <div class="aviso">
+            <p><strong th:text="${leccion.alineacion.estado}">Estado</strong></p>
+            <p th:text="${leccion.alineacion.texto}">Texto</p>
+            <p><a th:href="${leccion.alineacion.enlace}" rel="noopener" target="_blank"
+                  th:text="${leccion.alineacion.enlaceTexto} + ' (se abre en otra pestaña)'">Fuente</a></p>
+        </div>
+    </section>
+
+    <section id="conceptos" aria-labelledby="h-conceptos">
+        <h2 id="h-conceptos">2. Conceptos clave y errores frecuentes</h2>
+        <dl class="vocabulario">
+            <div th:each="t : ${leccion.vocabulario}">
+                <dt th:text="${t.palabra}">Palabra</dt>
+                <dd th:text="${t.explicacion}">Explicación</dd>
+            </div>
+        </dl>
+        <h3>Ideas equivocadas que pueden aparecer</h3>
+        <ul><li th:each="e : ${leccion.erroresFrecuentes}" th:text="${e}"></li></ul>
+    </section>
+
+    <section id="plan" aria-labelledby="h-plan">
+        <h2 id="h-plan">3. Plan de clase de <span th:text="${leccion.duracionMin}">50</span> minutos</h2>
+        <div class="tabla-scroll">
+            <table>
+                <caption class="solo-lectores">Cronograma de la clase</caption>
+                <thead>
+                <tr><th scope="col">Minutos</th><th scope="col">Momento</th><th scope="col">Maestra o maestro</th>
+                    <th scope="col">Niños</th><th scope="col">Evidencia</th></tr>
+                </thead>
+                <tbody>
+                <tr th:each="m : ${leccion.cronograma}">
+                    <td th:text="${m.desde} + '–' + ${m.hasta}">0–5</td>
+                    <th scope="row" th:text="${m.etapa}">Etapa</th>
+                    <td th:text="${m.docente}">...</td>
+                    <td th:text="${m.estudiantes}">...</td>
+                    <td th:text="${m.evidencia}">...</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="nota">Total planificado: <strong th:text="${leccion.minutosPlanificados()} + ' minutos'">50</strong>.
+            El último momento incluye el margen para ordenar.</p>
+    </section>
+
+    <section id="actividad" aria-labelledby="h-actividad">
+        <h2 id="h-actividad">4. Actividad: <span th:text="${leccion.actividad.nombre}">Nombre</span></h2>
+        <p><strong>Propósito:</strong> <span th:text="${leccion.actividad.proposito}"></span></p>
+        <p><strong>Organización:</strong> <span th:text="${leccion.actividad.organizacion}"></span></p>
+        <h3>Materiales</h3>
+        <ul><li th:each="x : ${leccion.actividad.materiales}" th:text="${x}"></li></ul>
+        <h3>Paso a paso</h3>
+        <ol><li th:each="p : ${leccion.actividad.pasos}" th:text="${p}"></li></ol>
+        <h3>Preguntas para hacer mientras circulas</h3>
+        <ul><li th:each="q : ${leccion.actividad.preguntasDocente}" th:text="${q}"></li></ul>
+        <h3>Seguridad y cuidado</h3>
+        <ul><li th:each="s : ${leccion.actividad.seguridad}" th:text="${s}"></li></ul>
+        <h3>Variantes</h3>
+        <p><strong>Sin tecnología:</strong> <span th:text="${leccion.actividad.sinTecnologia}"></span></p>
+        <p><strong>Dentro del aula:</strong> <span th:text="${leccion.actividad.dentroDelAula}"></span></p>
+    </section>
+
+    <section id="lectura" aria-labelledby="h-lectura">
+        <h2 id="h-lectura">5. Lectura para los niños</h2>
+        <article class="lectura">
+            <h3 th:text="${leccion.lectura.titulo}">Título</h3>
+            <p th:each="p : ${leccion.lectura.parrafos}" th:text="${p}"></p>
+            <h4>Preguntas</h4>
+            <ol><li th:each="q : ${leccion.lectura.preguntas}" th:text="${q}"></li></ol>
+        </article>
+    </section>
+
+    <section id="diapositivas" aria-labelledby="h-diapositivas">
+        <h2 id="h-diapositivas">6. Esquema de diapositivas</h2>
+        <ol class="diapositivas">
+            <li th:each="d : ${leccion.diapositivas}">
+                <h3 th:text="${d.titulo}">Título</h3>
+                <p class="texto-diapositiva" th:text="${d.texto}">Texto</p>
+                <p><em>Imagen sugerida:</em> <span th:text="${d.visual}"></span></p>
+                <p class="nota"><em>Nota:</em> <span th:text="${d.nota}"></span></p>
+            </li>
+        </ol>
+    </section>
+
+    <section id="ficha" aria-labelledby="h-ficha">
+        <h2 id="h-ficha">7. Ficha del estudiante</h2>
+        <p>Hoja imprimible lista para fotocopiar.</p>
+        <a class="boton sin-imprimir" th:href="@{/clases/{id}/ficha(id=${leccion.id})}">📄 Abrir la ficha para imprimir</a>
+    </section>
+
+    <section id="evaluacion" aria-labelledby="h-evaluacion">
+        <h2 id="h-evaluacion">8. Lista de cotejo</h2>
+        <p>Evalúa solo lo que pide el objetivo. No se penaliza la letra ni la velocidad para escribir.</p>
+        <div class="tabla-scroll">
+            <table>
+                <caption class="solo-lectores">Lista de cotejo con tres niveles de logro</caption>
+                <thead>
+                <tr><th scope="col">Criterio</th><th scope="col">Con autonomía</th>
+                    <th scope="col">Con apoyo</th><th scope="col">En proceso</th></tr>
+                </thead>
+                <tbody>
+                <tr th:each="c : ${leccion.listaCotejo}">
+                    <th scope="row" th:text="${c}">Criterio</th>
+                    <td class="celda-marca">☐</td><td class="celda-marca">☐</td><td class="celda-marca">☐</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="inclusion" aria-labelledby="h-inclusion">
+        <h2 id="h-inclusion">9. Accesibilidad e inclusión</h2>
+        <p>Pensado con Diseño Universal para el Aprendizaje: varias formas de recibir la información y de responder.</p>
+        <dl class="vocabulario">
+            <div th:each="a : ${leccion.accesibilidad}">
+                <dt th:text="${a.necesidad}">Necesidad</dt>
+                <dd th:text="${a.estrategia}">Estrategia</dd>
+            </div>
+        </dl>
+    </section>
+
+    <section id="notas" aria-labelledby="h-notas">
+        <h2 id="h-notas">10. Notas para la maestra o el maestro</h2>
+        <ul><li th:each="n : ${leccion.notasDocente}" th:text="${n}"></li></ul>
+    </section>
+
+    <section id="revisar" aria-labelledby="h-revisar">
+        <h2 id="h-revisar">11. Para revisar antes de usar</h2>
+        <ul class="revisiones">
+            <li th:each="r : ${leccion.revisar}" th:class="'rev rev-' + ${#strings.toLowerCase(r.etiqueta.name())}">
+                <strong th:text="${r.titulo()}">Revisar</strong>
+                <span th:text="${r.texto}">Texto</span>
+            </li>
+        </ul>
+    </section>
+</main>
+
+<footer th:replace="~{fragmentos :: pie}"></footer>
+</body>
+</html>

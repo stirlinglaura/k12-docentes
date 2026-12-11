@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Algo salió mal')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra}"></header>
+<main id="contenido" tabindex="-1">
+    <h1>Algo salió mal 😕</h1>
+    <p>El problema es nuestro, no tuyo. Espera un momento y vuelve a intentarlo.</p>
+    <a class="boton boton-grande" th:href="@{/}">Volver al inicio</a>
+</main>
+<footer th:replace="~{fragmentos :: pie}"></footer>
+</body>
+</html>

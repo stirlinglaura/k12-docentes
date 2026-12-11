@@ -1,0 +1,177 @@
+{
+  "id": "geometria",
+  "titulo": "Detectives de figuras",
+  "asignatura": "Matemática",
+  "grado": "3.º",
+  "edad": 8,
+  "duracionMin": 50,
+  "icono": "🔺",
+  "resumen": "Los niños descubren triángulos, cuadrados, rectángulos y círculos en la escuela y en fotos de Montevideo, los describen por sus lados y vértices y los clasifican explicando por qué.",
+  "preguntaGuia": "¿Qué figuras podemos descubrir en nuestra escuela y en fotos de Montevideo?",
+  "objetivosDocente": [
+    "Reconocer y describir triángulos, cuadrados, rectángulos y círculos a partir de sus características (bordes rectos o curvos, cantidad de lados y de vértices), en distintas posiciones y tamaños.",
+    "Clasificar figuras y explicar el criterio usado: «Las puse juntas porque…»."
+  ],
+  "objetivoEstudiante": "Hoy aprenderemos a descubrir figuras escondidas en la escuela y en Montevideo, y a explicar cómo sabemos cuál es cuál.",
+  "criteriosExito": [
+    "Digo el nombre de una figura aunque esté girada o sea grande o chica.",
+    "Cuento lados y vértices, y sé que el círculo no tiene.",
+    "Explico por qué dos figuras van juntas o separadas."
+  ],
+  "alineacion": {
+    "estado": "Propuesta aproximada: verificar en el programa vigente",
+    "texto": "La clase se ubica en Matemática, Tramo 3 (grados 3.º y 4.º), de la Educación Básica Integrada de ANEP. Verifica en el programa de Matemática de ese tramo cómo se presenta la geometría y qué nivel de formalización se espera antes de citarlo en tu planificación.",
+    "enlace": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/perfiles_de_tramo_diciembre_2023_0.pdf",
+    "enlaceTexto": "Perfiles de tramo de ANEP (EBI)"
+  },
+  "vocabulario": [
+    { "palabra": "Lado", "explicacion": "Cada borde recto de una figura." },
+    { "palabra": "Vértice", "explicacion": "La punta o esquina donde se juntan dos lados. Primero podemos decir «punta» y después «vértice»." },
+    { "palabra": "Triángulo", "explicacion": "Tiene 3 lados rectos y 3 vértices." },
+    { "palabra": "Cuadrado", "explicacion": "Tiene 4 lados rectos iguales y 4 vértices." },
+    { "palabra": "Rectángulo", "explicacion": "Tiene 4 lados rectos y 4 vértices. Los lados que se miran de frente son iguales." },
+    { "palabra": "Círculo", "explicacion": "Tiene un borde curvo. No tiene lados ni vértices." },
+    { "palabra": "Clasificar", "explicacion": "Juntar cosas que se parecen y explicar por qué." }
+  ],
+  "erroresFrecuentes": [
+    "«Un triángulo siempre tiene la punta para arriba»: si está girado piensan que es otra figura.",
+    "Llaman «rombo» a un cuadrado girado. Aclarar: sigue siendo un cuadrado.",
+    "«Un rectángulo tiene que ser largo y acostado».",
+    "«El círculo tiene un lado».",
+    "Contar vértices en figuras con esquinas redondeadas o con un lado abierto como si fueran figuras cerradas.",
+    "Clasificar por color o por tamaño en vez de por características de la figura."
+  ],
+  "cronograma": [
+    { "desde": 0, "hasta": 6, "etapa": "Activación con fotos de Montevideo",
+      "docente": "Muestra fotos (ventanas, un reloj, la señal de Ceda el paso, veredas) y pregunta: «¿Qué figuras ven?».",
+      "estudiantes": "Nombran figuras y señalan dónde las ven.",
+      "evidencia": "Vocabulario previo en voz alta." },
+    { "desde": 6, "hasta": 12, "etapa": "Modelado: lados, vértices y giros",
+      "docente": "Recorre el borde de una figura con el dedo, cuenta lados y puntas, gira un triángulo y pregunta: «¿Sigue siendo triángulo?». Muestra casi-figuras (una esquina redondeada, un lado abierto).",
+      "estudiantes": "Cuentan con el dedo y deciden «sí» o «no» justificando.",
+      "evidencia": "Justificaciones sobre figuras giradas y casi-figuras." },
+    { "desde": 12, "hasta": 27, "etapa": "Detectives en parejas",
+      "docente": "Reparte las fichas y circula con preguntas: «¿Cómo lo sabes?».",
+      "estudiantes": "Buscan 2 objetos del salón o de las fotos, dicen la figura y completan la tabla con lados y vértices.",
+      "evidencia": "Tabla de hallazgos." },
+    { "desde": 27, "hasta": 37, "etapa": "Construcción y clasificación",
+      "docente": "Propone construir una figura con palitos o lana y agrupar figuras de dos maneras posibles.",
+      "estudiantes": "Construyen, agrupan las tarjetas y explican su criterio.",
+      "evidencia": "Figura construida y criterio explicado." },
+    { "desde": 37, "hasta": 45, "etapa": "Puesta en común y afiche",
+      "docente": "Elige 2 o 3 parejas con criterios distintos y escribe en un afiche las ideas acordadas: «Un triángulo tiene 3 lados y 3 vértices».",
+      "estudiantes": "Comparten, comparan criterios y corrigen ideas.",
+      "evidencia": "Afiche de la clase." },
+    { "desde": 45, "hasta": 50, "etapa": "Ticket de salida y orden",
+      "docente": "Entrega el ticket y recoge los materiales.",
+      "estudiantes": "Completan el ticket (escribiendo, dibujando o diciéndolo) y guardan los materiales.",
+      "evidencia": "Ticket de salida." }
+  ],
+  "actividad": {
+    "nombre": "Detectives de figuras",
+    "proposito": "Reconocer figuras por sus características y no por cómo se ven en una sola posición.",
+    "materiales": [
+      "Tarjetas de figuras (incluir triángulos y rectángulos largos y finos, figuras giradas y algunas casi-figuras)",
+      "Fotografías impresas de calles, plazas y edificios de Montevideo",
+      "Palitos de helado sin punta, lana o cordón y tapas circulares",
+      "Ficha del estudiante, lápices y reglas",
+      "Cinta adhesiva y un afiche"
+    ],
+    "organizacion": "Parejas con roles flexibles: observador/a, constructor/a, dibujante y comunicador/a.",
+    "pasos": [
+      "Elegimos dos objetos (del salón o de una foto) y decimos qué figura tienen.",
+      "Tocamos el borde con el dedo: contamos los lados rectos y las puntas.",
+      "Anotamos en la tabla: objeto, figura, lados y vértices.",
+      "Construimos una figura con palitos o lana y explicamos cómo supimos cuántos palitos hacían falta.",
+      "Agrupamos las tarjetas de una manera y explicamos: «Las puse juntas porque…»."
+    ],
+    "preguntasDocente": [
+      "¿Cómo supiste que es un triángulo?",
+      "¿Qué cambió y qué no cambió cuando lo giramos?",
+      "¿Por qué el círculo no tiene lados ni vértices?",
+      "¿De qué otra manera podrías juntar estas figuras?",
+      "¿Esta figura es un triángulo o casi un triángulo? ¿Qué le falta?"
+    ],
+    "seguridad": [
+      "Caminar despacio por el salón y no subirse a sillas ni a mesas.",
+      "Usar palitos sin punta y no llevarse materiales a la boca.",
+      "Evitar objetos de vidrio, pesados o ubicados en altura.",
+      "Devolver los materiales a su caja."
+    ],
+    "sinTecnologia": "Las fotos de Montevideo se imprimen o se muestran en láminas. Todo el resto de la clase usa solo materiales concretos.",
+    "dentroDelAula": "La búsqueda se hace sobre objetos del salón y fotos que cada pareja recibe en su mesa. Nadie necesita desplazarse para participar."
+  },
+  "lectura": {
+    "titulo": "Detectives de figuras",
+    "parrafos": [
+      "En Montevideo hay figuras escondidas por todas partes. Las ventanas de la escuela tienen forma de rectángulo. Un rectángulo tiene cuatro lados rectos y cuatro puntas. Esas puntas se llaman vértices.",
+      "El reloj de la pared es un círculo. Su borde es una línea curva, por eso el círculo no tiene lados ni vértices. La señal de Ceda el paso tiene forma de triángulo. Un triángulo tiene tres lados y tres vértices. Algunas baldosas de las veredas son cuadrados, con cuatro lados iguales y cuatro vértices.",
+      "Una figura no cambia de nombre si la giramos. Un triángulo sigue siendo un triángulo aunque esté dado vuelta. Tampoco importa si es grande o chico, rojo o azul. Lo que importa es cómo es: sus lados y sus vértices.",
+      "Un buen detective toca el borde con el dedo, cuenta con cuidado y explica cómo lo pensó."
+    ],
+    "preguntas": [
+      "¿Cuántos lados y cuántos vértices tiene un triángulo?",
+      "¿Por qué el círculo no tiene vértices?",
+      "Para pensar: si giro un cuadrado, ¿sigue siendo un cuadrado? ¿Cómo lo sabes?"
+    ]
+  },
+  "diapositivas": [
+    { "titulo": "Misión detectives", "texto": "Hoy buscamos figuras escondidas.", "visual": "Foto de una calle de Montevideo con una lupa.", "nota": "Dejar que los niños nombren lo que ven." },
+    { "titulo": "¿Qué figuras ven?", "texto": "Ventanas, reloj, señales, veredas.", "visual": "Cuatro fotos grandes, una por pantalla o en láminas.", "nota": "Aceptar nombres informales («pelota», «ventana») y llevarlos a figuras." },
+    { "titulo": "Lados y vértices", "texto": "Lado = borde recto. Vértice = punta.", "visual": "Triángulo con lados y puntas marcados con colores y números.", "nota": "No depender solo del color: numerar también." },
+    { "titulo": "¿Sigue siendo triángulo?", "texto": "Giramos y comparamos.", "visual": "Mismo triángulo en tres posiciones y tres tamaños.", "nota": "Tener un triángulo recortable para girar." },
+    { "titulo": "¿Sí o casi?", "texto": "Figuras con esquina redonda o con un lado abierto.", "visual": "Seis figuras: tres son figuras y tres son casi-figuras.", "nota": "Pedir una razón por cada respuesta." },
+    { "titulo": "Nuestra investigación", "texto": "Buscar, contar, anotar, construir.", "visual": "Cuatro pictogramas: ojo, dedo, lápiz, palitos.", "nota": "Explicar roles y tiempos." },
+    { "titulo": "Lo que descubrimos", "texto": "Escribimos nuestras ideas en el afiche.", "visual": "Afiche vacío para completar entre todos.", "nota": "Registrar las frases tal como las dicen los niños y mejorarlas juntos." }
+  ],
+  "ficha": {
+    "titulo": "Detectives de figuras",
+    "instrucciones": "Busca figuras, toca el borde con el dedo y cuenta con cuidado.",
+    "items": [
+      { "tipo": "TABLA", "titulo": "Mis hallazgos", "consigna": "Anota dos objetos que encontraste.", "opciones": ["Objeto", "Figura", "Lados", "Vértices"] },
+      { "tipo": "DIBUJO", "titulo": "Mi hallazgo favorito", "consigna": "Dibuja el objeto y marca con un círculo las puntas.", "opciones": [] },
+      { "tipo": "COMPLETAR", "titulo": "Se parecen o son distintas", "consigna": "El ____________ y el ____________ se parecen porque ____________________. Son distintos porque ____________________.", "opciones": [] },
+      { "tipo": "CASILLAS", "titulo": "Lo que construí", "consigna": "Marca la figura que construiste con palitos o lana.", "opciones": ["Triángulo", "Cuadrado", "Rectángulo", "Círculo"] },
+      { "tipo": "CASILLAS", "titulo": "Cómo trabajé", "consigna": "Marca lo que hiciste.", "opciones": ["Toqué el borde con el dedo", "Conté con cuidado", "Escuché a mi compañero/a", "Expliqué cómo lo pensé"] },
+      { "tipo": "COMPLETAR", "titulo": "Ticket de salida", "consigna": "Un triángulo tiene ______ lados y ______ vértices. Un círculo tiene ______ lados. (Puedes dibujarlo o decírselo a tu maestra).", "opciones": [] }
+    ]
+  },
+  "listaCotejo": [
+    "Reconoce las cuatro figuras aunque estén giradas o tengan distinto tamaño.",
+    "Cuenta lados y vértices correctamente y explica por qué el círculo no tiene.",
+    "Distingue una figura de una casi-figura y justifica.",
+    "Clasifica usando una característica de la figura (no el color ni el tamaño).",
+    "Explica cómo pensó, con palabras, dibujo o materiales."
+  ],
+  "accesibilidad": [
+    { "necesidad": "Aprender viendo, oyendo o tocando", "estrategia": "Figuras para mirar, tocar y recorrer con el dedo; explicación oral con gestos y dibujos." },
+    { "necesidad": "Responder de distintas maneras", "estrategia": "Se puede responder hablando, señalando, construyendo, dibujando o escribiendo." },
+    { "necesidad": "Dificultades de lectura o escritura", "estrategia": "Consignas cortas con pictogramas; la tabla puede completarse con dibujos o con tarjetas." },
+    { "necesidad": "Baja visión", "estrategia": "Tarjetas grandes de alto contraste y con bordes gruesos; materiales sobre la mesa; ficha ampliada." },
+    { "necesidad": "Dificultades auditivas", "estrategia": "Consignas escritas y con imágenes; ubicar a la pareja cerca y hablar de frente." },
+    { "necesidad": "Movilidad reducida", "estrategia": "Todo se puede hacer desde la mesa con fotos y objetos acercados; roles sin desplazamiento." },
+    { "necesidad": "Atención", "estrategia": "Pasos de a uno con tarjetas, temporizador visible y roles claros." },
+    { "necesidad": "Aprende español", "estrategia": "Glosario visual (lado, vértice, triángulo, cuadrado, rectángulo, círculo) y permitir señalar." },
+    { "necesidad": "Necesita más desafío", "estrategia": "Construir una figura nueva uniendo dos figuras y describirla, o encontrar la señal de PARE y contar sus lados." }
+  ],
+  "notasDocente": [
+    "Idea central: las figuras se reconocen por sus características, no por su posición, tamaño o color.",
+    "Antes de la clase: imprimir las fotos, preparar las tarjetas (con figuras giradas y finas) y dejar en cada mesa una caja con palitos y lana.",
+    "Mostrar siempre triángulos y rectángulos en distintas posiciones para evitar que asocien cada figura a una sola orientación.",
+    "Acompañar con preguntas: «¿Cómo lo sabes?», «¿Qué pasa si lo giro?».",
+    "Si terminan antes: construir una figura nueva con dos figuras y describirla.",
+    "Si necesitan más tiempo: trabajar con dos figuras en lugar de cuatro.",
+    "En la puesta en común, el afiche con las ideas acordadas es la forma de cerrar la clase («institucionalizar» lo aprendido).",
+    "Conexión con otras áreas: Artes visuales (mosaicos) y Educación física (formar figuras con el cuerpo).",
+    "Para continuar: comparar lados iguales y distintos, y medir con regla."
+  ],
+  "revisar": [
+    { "etiqueta": "HECHO", "texto": "En la clase se usa «círculo» como lo usan los niños (figura de borde curvo). Matemáticamente, círculo es la superficie y circunferencia es el borde: decide si lo mencionas." },
+    { "etiqueta": "HECHO", "texto": "La señal de PARE tiene 8 lados y la de Ceda el paso es un triángulo: confirma con fotos reales de tu barrio." },
+    { "etiqueta": "ENSENANZA", "texto": "Se trabajan cuadrado y rectángulo como figuras distintas por sus características visibles. Evita decir «el cuadrado no es un rectángulo». Si un niño pregunta, puedes decir que el cuadrado es un rectángulo muy especial, como desafío." },
+    { "etiqueta": "FUENTE", "texto": "La alineación con el programa EBI es aproximada: verifica cómo se presenta la geometría en Matemática del Tramo 3." },
+    { "etiqueta": "CONTEXTO", "texto": "No todas las veredas tienen baldosas cuadradas: usa fotos de lugares que tus estudiantes reconozcan." },
+    { "etiqueta": "SEGURIDAD", "texto": "Ajusta las normas al espacio y a los materiales reales de tu escuela." },
+    { "etiqueta": "INCLUSION", "texto": "Las adaptaciones son generales: ajústalas a las necesidades reales de tu grupo cuidando su privacidad." }
+  ]
+}

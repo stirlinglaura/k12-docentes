@@ -1,0 +1,181 @@
+{
+  "id": "ecosistemas",
+  "titulo": "Detectives del ecosistema",
+  "asignatura": "Ciencias (naturaleza y ambiente)",
+  "grado": "3.º",
+  "edad": 8,
+  "duracionMin": 50,
+  "icono": "🌿",
+  "resumen": "Los niños investigan un metro cuadrado del patio: distinguen seres vivos, elementos no vivos y restos de seres vivos, y explican una relación con una flecha.",
+  "preguntaGuia": "¿Quién vive en un pedacito de nuestro patio y cómo se ayudan entre sí?",
+  "objetivosDocente": [
+    "Observar un espacio natural cercano y registrar evidencias (dibujo o palabras) de seres vivos, elementos no vivos y restos de seres vivos.",
+    "Explicar con un ejemplo una relación entre dos elementos del ambiente, usando «porque»."
+  ],
+  "objetivoEstudiante": "Hoy aprenderemos a investigar un pedacito del patio: buscar quién vive ahí, qué cosas no están vivas y cómo se ayudan entre sí.",
+  "criteriosExito": [
+    "Encuentro 2 seres vivos y 2 elementos no vivos y los dibujo o los escribo.",
+    "Uno dos cosas con una flecha y digo: «… necesita … porque …».",
+    "Investigo sin dañar: no arranco, no atrapo y no toco lo que no conozco."
+  ],
+  "alineacion": {
+    "estado": "Propuesta aproximada: verificar en el programa vigente",
+    "texto": "La clase se ubica en el Tramo 3 (grados 3.º y 4.º) de la Educación Básica Integrada de ANEP, en el espacio de ciencias de la naturaleza y ambiente. Los contenidos exactos (ecosistema, biodiversidad, adaptaciones) y el nombre de la unidad curricular deben comprobarse en el programa antes de citarlos en la planificación.",
+    "enlace": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/perfiles_de_tramo_diciembre_2023_0.pdf",
+    "enlaceTexto": "Perfiles de tramo de ANEP (EBI)"
+  },
+  "vocabulario": [
+    { "palabra": "Ser vivo", "explicacion": "Nace, crece, se reproduce y necesita lo que le da el ambiente: agua, aire, luz o alimento. Ejemplos: un ceibo, una hormiga, un hornero." },
+    { "palabra": "Elemento no vivo", "explicacion": "No nace, no crece y no se reproduce. Ejemplos: el agua, el aire, la luz del sol, una piedra." },
+    { "palabra": "Resto de un ser vivo", "explicacion": "Estuvo vivo pero ya no lo está. Ejemplos: una hoja seca, un palito, una pluma." },
+    { "palabra": "Ecosistema", "explicacion": "Un lugar donde hay seres vivos y elementos no vivos que se relacionan y se necesitan." },
+    { "palabra": "Evidencia", "explicacion": "Algo que veo, escucho o toco y que me ayuda a explicar lo que pienso." }
+  ],
+  "erroresFrecuentes": [
+    "«Todo lo que se mueve está vivo» (el viento, el agua de un charco, una hoja que vuela).",
+    "«Las plantas no son seres vivos porque no se mueven».",
+    "«La tierra no tiene vida»: la tierra tiene partes no vivas (arena, piedritas) y también seres vivos muy chiquitos.",
+    "«Una hoja seca todavía está viva».",
+    "«El sol y el agua son seres vivos porque ayudan a las plantas»."
+  ],
+  "cronograma": [
+    { "desde": 0, "hasta": 5, "etapa": "Desafío inicial",
+      "docente": "Muestra una foto de un patio, plaza o monte de Uruguay y pregunta: «¿Aquí hay solamente seres vivos?».",
+      "estudiantes": "Observan, opinan y anticipan.",
+      "evidencia": "Ideas previas dichas en voz alta." },
+    { "desde": 5, "hasta": 10, "etapa": "Tres grupos",
+      "docente": "Reparte tarjetas (ceibo, hormiga, piedra, agua, hoja seca, pluma) y las pega bajo tres carteles: Seres vivos, No vivos, Estuvieron vivos. Presenta la palabra ecosistema.",
+      "estudiantes": "Clasifican en grupo grande y justifican cada decisión.",
+      "evidencia": "Razones dadas («lo puse acá porque…»)." },
+    { "desde": 10, "hasta": 14, "etapa": "Cómo investigar",
+      "docente": "Modela cómo observar sin dañar, muestra la zona de 1 m y presenta los roles y las normas.",
+      "estudiantes": "Repiten las normas con sus palabras y se organizan en parejas.",
+      "evidencia": "Normas comprendidas." },
+    { "desde": 14, "hasta": 29, "etapa": "Investigación en parejas",
+      "docente": "Circula, hace preguntas y no da respuestas directas: «¿Qué te hace pensar eso?».",
+      "estudiantes": "Buscan 2 seres vivos y 2 no vivos, dibujan y completan la tabla de la ficha. Los roles se rotan a mitad de tiempo.",
+      "evidencia": "Dibujo y tabla de la ficha." },
+    { "desde": 29, "hasta": 38, "etapa": "Relaciones con flechas",
+      "docente": "Muestra un ejemplo: ceibo ← agua. Pide una relación por pareja.",
+      "estudiantes": "Unen dos elementos con una flecha y completan: «… necesita … porque …».",
+      "evidencia": "Frase con «porque» en la ficha." },
+    { "desde": 38, "hasta": 45, "etapa": "Puesta en común",
+      "docente": "Elige 2 o 3 parejas, compara hallazgos, escribe en un afiche las ideas acordadas y propone una acción de cuidado para el patio.",
+      "estudiantes": "Comparten, comparan («¿por qué no encontramos lo mismo?») y votan una acción de cuidado.",
+      "evidencia": "Afiche de la clase." },
+    { "desde": 45, "hasta": 50, "etapa": "Ticket de salida y orden",
+      "docente": "Propone una sola frase: «Hoy descubrí que…». Se puede dibujar, decir o escribir. Cierra con lavado de manos.",
+      "estudiantes": "Completan el ticket y guardan los materiales.",
+      "evidencia": "Ticket de salida." }
+  ],
+  "actividad": {
+    "nombre": "Detectives del ecosistema",
+    "proposito": "Observar con atención, registrar evidencias y descubrir que los elementos de un lugar se relacionan.",
+    "materiales": [
+      "Un aro de lana o cordón de 1 metro por pareja (para marcar la zona)",
+      "Ficha del estudiante y lápices",
+      "Lupa (opcional)",
+      "Tarjetas con imágenes para el juego de los tres grupos",
+      "Para la variante en el aula: bandeja con muestras seguras y fotos grandes"
+    ],
+    "organizacion": "Parejas con dos roles que se rotan a la mitad: observador/a y registrador/a.",
+    "pasos": [
+      "Colocamos el aro de lana en el suelo y miramos en silencio durante un minuto.",
+      "Buscamos 2 seres vivos y 2 elementos no vivos. No los tocamos si no los conocemos.",
+      "Dibujamos lo que encontramos y lo anotamos en la tabla.",
+      "Elegimos 2 cosas que se relacionan y las unimos con una flecha.",
+      "Decimos nuestra frase: «… necesita … porque …»."
+    ],
+    "preguntasDocente": [
+      "¿Qué viste que te hace pensar que está vivo?",
+      "¿Qué elemento no vivo le sirve a un ser vivo?",
+      "¿Todos encontraron lo mismo? ¿Por qué puede ser?",
+      "¿Qué pasaría si faltara agua, luz o refugio?",
+      "¿Cómo podemos investigar sin dañar?"
+    ],
+    "seguridad": [
+      "No arrancar plantas, no atrapar animales y no tocar hongos, excrementos ni basura.",
+      "Usar sombrero, tener agua a mano y protección solar si el sol es fuerte.",
+      "Antes de salir, revisar el lugar (vidrios, nidos de avispas) y preguntar a las familias por alergias a picaduras.",
+      "Definir límites visibles de la zona y contar a los niños al salir y al volver.",
+      "Lavarse las manos al terminar."
+    ],
+    "sinTecnologia": "Toda la clase funciona sin proyector: la foto inicial se muestra impresa o en una lámina y el afiche se escribe a mano.",
+    "dentroDelAula": "Cada pareja recibe una bandeja con muestras seguras recogidas antes por la maestra (hojas, piedras, un frasco con tierra, una pluma) y una foto grande de un patio o una plaza para investigar."
+  },
+  "lectura": {
+    "titulo": "Un pequeño mundo cerca de nosotros",
+    "parrafos": [
+      "Mira el patio de la escuela. ¿Qué hay allí? Quizás un ceibo con flores rojas, hormigas que caminan en fila y un hornero que busca comida en el suelo. Todos ellos son seres vivos: nacen, crecen, se reproducen y necesitan agua, aire, luz o alimento.",
+      "También hay cosas que no están vivas: el agua, el aire, la luz del sol y las piedras. ¡Pero son muy importantes! Sin agua y sin luz, el ceibo no podría crecer.",
+      "Un lugar donde hay seres vivos y elementos no vivos que se relacionan se llama ecosistema. El hornero usa barro para construir su nido. La lombriz vive en la tierra. Todos se necesitan.",
+      "A veces encontramos cosas que estuvieron vivas, como una hoja seca o una pluma. Ya no son seres vivos, pero pueden servir de refugio o de alimento para otros.",
+      "Un buen investigador observa sin dañar: mira, escucha, dibuja y cuida."
+    ],
+    "preguntas": [
+      "¿Qué necesita el ceibo para crecer?",
+      "¿Qué usa el hornero para construir su nido?",
+      "Para pensar: ¿qué pasaría en el patio si no lloviera durante mucho tiempo?"
+    ]
+  },
+  "diapositivas": [
+    { "titulo": "Misión científica", "texto": "Hoy investigamos un pequeño ecosistema.", "visual": "Foto de un patio o monte uruguayo.", "nota": "Pregunta inicial: ¿solo hay seres vivos?" },
+    { "titulo": "¿Qué forma un ecosistema?", "texto": "Seres vivos + elementos no vivos + relaciones.", "visual": "Tres círculos que se unen con flechas.", "nota": "Una sola idea por pantalla." },
+    { "titulo": "Vivo, no vivo o estuvo vivo", "texto": "¿Dónde ponemos la hoja seca?", "visual": "Seis fotos grandes: ceibo, hormiga, piedra, agua, hoja seca, pluma.", "nota": "Dejar discutir: no hay que apurar la respuesta." },
+    { "titulo": "Observar como científicos", "texto": "Mirar, escuchar, dibujar, preguntar. Sin dañar.", "visual": "Pictogramas de ojo, oreja, lápiz y mano abierta.", "nota": "Repasar las normas de seguridad." },
+    { "titulo": "Nuestra investigación", "texto": "2 seres vivos, 2 no vivos y 1 relación.", "visual": "Foto del aro de lana en el pasto.", "nota": "Indicar los roles y el tiempo." },
+    { "titulo": "Una relación con flecha", "texto": "El ceibo necesita agua porque…", "visual": "Dibujo de un ceibo y una gota con flecha.", "nota": "Modelar una frase completa." },
+    { "titulo": "Cuidamos el ecosistema", "texto": "¿Qué podemos hacer en nuestro patio?", "visual": "Foto del patio con espacio para votar.", "nota": "Elegir una sola acción posible." }
+  ],
+  "ficha": {
+    "titulo": "Detectives del ecosistema",
+    "instrucciones": "Observa tu zona con atención. Escribe o dibuja lo que de verdad ves.",
+    "items": [
+      { "tipo": "DIBUJO", "titulo": "Mi zona de investigación", "consigna": "Dibuja lo que ves en tu zona.", "opciones": [] },
+      { "tipo": "TABLA", "titulo": "Lo que encontré", "consigna": "Anota dos cosas en cada columna.", "opciones": ["Seres vivos", "No vivos", "Estuvieron vivos"] },
+      { "tipo": "COMPLETAR", "titulo": "Una relación", "consigna": "___________ necesita ___________ porque ____________________.", "opciones": [] },
+      { "tipo": "COMPLETAR", "titulo": "Mi pregunta", "consigna": "Me pregunto ____________________________________.", "opciones": [] },
+      { "tipo": "CASILLAS", "titulo": "Cómo investigué", "consigna": "Marca lo que hiciste.", "opciones": ["Observé con atención", "Anoté lo que vi de verdad", "Escuché a mi compañero/a", "Investigué sin dañar"] },
+      { "tipo": "COMPLETAR", "titulo": "Ticket de salida", "consigna": "Hoy descubrí que ____________________________. (Puedes dibujarlo o decírselo a tu maestra).", "opciones": [] }
+    ]
+  },
+  "listaCotejo": [
+    "Distingue un ser vivo de un elemento no vivo y da una razón.",
+    "Ubica un resto de ser vivo en el grupo adecuado o explica su duda.",
+    "Explica una relación usando «porque».",
+    "Registra lo que observó (dibujo o palabras) sin inventar.",
+    "Investiga cuidando el ambiente."
+  ],
+  "accesibilidad": [
+    { "necesidad": "Aprender viendo, oyendo o tocando", "estrategia": "Cada idea se presenta con imagen, palabra y, cuando se puede, con un objeto real para tocar." },
+    { "necesidad": "Responder de distintas maneras", "estrategia": "Se puede dibujar, decir en voz alta, señalar tarjetas o escribir. La evaluación mira la idea, no la letra." },
+    { "necesidad": "Dificultades de lectura o escritura", "estrategia": "Consignas cortas con pictogramas, banco de palabras con imágenes y el rol de registrador/a que puede dibujar." },
+    { "necesidad": "Baja visión", "estrategia": "Láminas grandes de alto contraste, lupa, muestras acercadas a la mesa y ficha ampliada." },
+    { "necesidad": "Dificultades auditivas", "estrategia": "Consignas también escritas y con gestos, hablar de frente y ubicar a la pareja cerca." },
+    { "necesidad": "Movilidad reducida", "estrategia": "Variante dentro del aula con bandeja de muestras, o elegir una zona del patio de fácil acceso. Roles que no exijan agacharse." },
+    { "necesidad": "Atención", "estrategia": "Pasos de a uno con tarjetas, temporizador visible y roles claros." },
+    { "necesidad": "Aprende español", "estrategia": "Glosario visual con las cinco palabras clave y permiso para señalar y decir una sola palabra." },
+    { "necesidad": "Necesita más desafío", "estrategia": "Buscar una relación entre tres elementos o descubrir quién ayuda a otro ser vivo a protegerse." }
+  ],
+  "notasDocente": [
+    "Idea central: un ecosistema es un lugar donde seres vivos y elementos no vivos se relacionan.",
+    "Antes de la clase: recorrer el patio o la plaza, quitar vidrios y basura, y probar el aro de 1 metro.",
+    "Preparar tres carteles: Seres vivos, No vivos y Estuvieron vivos.",
+    "Acompañar con preguntas, no con respuestas: «¿Qué te hace pensar eso?».",
+    "Si terminan antes: que busquen una segunda relación o dibujen a quién ayuda ese lugar.",
+    "Si necesitan más tiempo: reducir la tabla a 1 ser vivo y 1 no vivo.",
+    "No se trabajan todavía productores, consumidores ni cadenas alimentarias.",
+    "Conexión con otras áreas: Lengua (describir oralmente) y Artes visuales (dibujo de observación).",
+    "Para continuar: ¿qué comen los seres vivos de nuestra zona? Primeras cadenas de dos eslabones."
+  ],
+  "revisar": [
+    { "etiqueta": "HECHO", "texto": "La definición de ser vivo (nace, crece, se reproduce y necesita agua, aire, luz o alimento): confirma que coincide con el texto que usa tu escuela." },
+    { "etiqueta": "HECHO", "texto": "La tierra tiene partes no vivas y también organismos muy pequeños: por eso no se presenta como algo «sin vida»." },
+    { "etiqueta": "HECHO", "texto": "El hornero construye su nido con barro: comprueba si hay horneros donde está tu escuela o cambia el ejemplo." },
+    { "etiqueta": "FUENTE", "texto": "La alineación con el programa EBI es aproximada: verifica los contenidos y el nombre de la unidad curricular antes de citarlos." },
+    { "etiqueta": "CONTEXTO", "texto": "Ceibo, hornero y lombriz son ejemplos probables en Uruguay, pero reemplázalos por lo que realmente hay en tu patio o plaza." },
+    { "etiqueta": "SEGURIDAD", "texto": "Revisa el lugar, pregunta por alergias a picaduras y define los límites de la zona según el protocolo de tu escuela." },
+    { "etiqueta": "ENSENANZA", "texto": "Los tres grupos (vivo, no vivo, estuvo vivo) evitan forzar una clasificación en dos. Decide si los usas con tu grupo." },
+    { "etiqueta": "INCLUSION", "texto": "Las adaptaciones son generales: ajústalas a las necesidades reales de tu grupo cuidando su privacidad." }
+  ]
+}

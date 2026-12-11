@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Inicio')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra}"></header>
+
+<main id="contenido" tabindex="-1">
+    <section class="heroe">
+        <h1>Prepara tu clase en minutos</h1>
+        <p class="lead">Planes de clase para primaria con actividad, lectura para niños, ficha imprimible,
+            ideas de accesibilidad y notas para revisar.</p>
+        <a class="boton boton-grande" th:href="@{/generador}">✨ Armar una clase nueva con IA</a>
+    </section>
+
+    <section aria-labelledby="titulo-clases">
+        <h2 id="titulo-clases">Clases listas para usar</h2>
+        <ul class="tarjetas">
+            <li th:each="l : ${lecciones}" class="tarjeta">
+                <span class="icono" aria-hidden="true" th:text="${l.icono}">🌿</span>
+                <h3><a th:href="@{/clases/{id}(id=${l.id})}" th:text="${l.titulo}">Título</a></h3>
+                <p class="chips">
+                    <span th:text="${l.asignatura}">Matemática</span>
+                    <span th:text="${l.grado} + ' · ' + ${l.edad} + ' años'">3.º · 8 años</span>
+                    <span th:text="${l.duracionMin} + ' min'">50 min</span>
+                </p>
+                <p th:text="${l.resumen}">Resumen</p>
+                <a class="boton" th:href="@{/clases/{id}(id=${l.id})}"
+                   th:attr="aria-label='Abrir la clase ' + ${l.titulo}">Abrir clase</a>
+            </li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="titulo-como" class="como">
+        <h2 id="titulo-como">¿Cómo funciona?</h2>
+        <ol class="pasos">
+            <li><strong>Elige una clase</strong> o genera la tuya con el Generador.</li>
+            <li><strong>Revisa y adapta</strong> a tu grupo con las marcas «Para revisar».</li>
+            <li><strong>Imprime o comparte</strong> el enlace con tus colegas por WhatsApp.</li>
+        </ol>
+    </section>
+</main>
+
+<footer th:replace="~{fragmentos :: pie}"></footer>
+</body>
+</html>

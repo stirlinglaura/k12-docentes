@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!--
+  Fragmentos reutilizables (como "piezas de Lego" que todas las páginas incluyen).
+  Se usan con th:replace="~{fragmentos :: nombre(parametros)}".
+-->
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:fragment="cabeza(titulo)">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${titulo} + ' · Clases K12'">Clases K12</title>
+    <meta name="description" content="Clases de primaria listas para usar: plan, actividad, lectura y ficha imprimible. Pensado para maestras y maestros de Uruguay.">
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+    <script th:src="@{/js/app.js}" defer></script>
+</head>
+<body>
+
+<!-- Barra superior: salto de contenido, navegación y ajustes de accesibilidad -->
+<header th:fragment="barra" class="barra">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+    <div class="barra-interna">
+        <a class="marca" th:href="@{/}">🍎 <span>Clases K12</span></a>
+        <nav aria-label="Navegación principal">
+            <a th:href="@{/}">Clases</a>
+            <a th:href="@{/generador}">Generador</a>
+            <a th:if="${@environment.getProperty('k12.guardado.habilitado') == 'true'}" th:href="@{/guardar}">Guardar clase</a>
+        </nav>
+        <div class="ajustes" role="group" aria-label="Ajustes de lectura">
+            <button type="button" data-accion="letra-menos" aria-label="Letra más chica">A−</button>
+            <button type="button" data-accion="letra-mas" aria-label="Letra más grande">A+</button>
+            <button type="button" data-accion="contraste" aria-pressed="false">Alto contraste</button>
+        </div>
+    </div>
+</header>
+
+<!-- Botones para compartir el enlace. Se activan desde app.js -->
+<div th:fragment="compartir(titulo)" class="compartir" role="group" aria-label="Compartir esta página">
+    <button type="button" data-accion="copiar-enlace">🔗 Copiar enlace</button>
+    <a class="boton" data-accion="whatsapp" th:attr="data-titulo=${titulo}" href="https://wa.me/" rel="noopener" target="_blank">💬 Enviar por WhatsApp</a>
+    <button type="button" data-accion="imprimir">🖨️ Imprimir</button>
+    <span class="estado" role="status" aria-live="polite" data-estado></span>
+</div>
+
+<footer th:fragment="pie" class="pie">
+    <p>Material de apoyo para maestras y maestros. Tu criterio profesional manda: revisa siempre las notas
+        <strong>«Para revisar»</strong> antes de usar una clase.</p>
+    <p>Este sitio no guarda datos de estudiantes ni de docentes.</p>
+</footer>
+
+</body>
+</html>

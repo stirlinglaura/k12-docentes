@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Generador')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra}"></header>
+
+<main id="contenido" tabindex="-1">
+    <h1>Generador de clases con IA</h1>
+    <p class="lead">Completa los datos de tu grupo. Al final recibirás un texto listo para pegar en tu asistente de IA.
+        Primero te mostrará una <strong>vista previa</strong> para que la revises y recién después creará los materiales.</p>
+
+    <div class="aviso">
+        <p><strong>Cuida la privacidad:</strong> no escribas nombres ni diagnósticos de estudiantes reales. Este sitio no guarda lo que completes.</p>
+    </div>
+
+    <!-- th:object conecta el formulario con el record DatosClase del controlador -->
+    <form method="post" th:action="@{/generador}" class="formulario">
+        <label>Escuela y contexto
+            <input type="text" name="contexto" th:value="${datos.contexto}" maxlength="200">
+        </label>
+        <div class="fila">
+            <label>Grado
+                <input type="text" name="grado" th:value="${datos.grado}" maxlength="20">
+            </label>
+            <label>Edad
+                <input type="text" name="edad" th:value="${datos.edad}" maxlength="3" inputmode="numeric">
+            </label>
+            <label>Duración (minutos)
+                <input type="text" name="duracion" th:value="${datos.duracion}" maxlength="3" inputmode="numeric">
+            </label>
+            <label>Cantidad de estudiantes
+                <input type="text" name="estudiantes" th:value="${datos.estudiantes}" maxlength="3" inputmode="numeric">
+            </label>
+        </div>
+        <label>Asignatura
+            <input type="text" name="asignatura" th:value="${datos.asignatura}" maxlength="100">
+        </label>
+        <label>Tema
+            <input type="text" name="tema" th:value="${datos.tema}" maxlength="200">
+        </label>
+        <label>¿Qué saben ya tus estudiantes?
+            <textarea name="conocimientosPrevios" rows="2" maxlength="400" th:text="${datos.conocimientosPrevios}"></textarea>
+        </label>
+        <label>Recursos y espacios disponibles
+            <textarea name="recursos" rows="2" maxlength="400" th:text="${datos.recursos}"></textarea>
+        </label>
+        <label>Necesidades del grupo (sin nombres ni diagnósticos)
+            <textarea name="necesidades" rows="2" maxlength="400" th:text="${datos.necesidades}"></textarea>
+        </label>
+        <label>Largo de la lectura (palabras)
+            <input type="text" name="palabrasLectura" th:value="${datos.palabrasLectura}" maxlength="20">
+        </label>
+        <button type="submit" class="boton boton-grande">✨ Crear mi texto</button>
+    </form>
+
+    <section th:if="${prompt != null}" aria-labelledby="h-resultado" class="resultado">
+        <h2 id="h-resultado" tabindex="-1">Tu texto está listo</h2>
+        <p>Cópialo y pégalo en tu asistente de IA. Revisa la vista previa antes de aprobar los materiales finales.</p>
+        <label for="texto-prompt" class="solo-lectores">Texto para copiar</label>
+        <textarea id="texto-prompt" class="prompt" rows="22" readonly th:text="${prompt}"></textarea>
+        <p class="acciones">
+            <button type="button" data-accion="copiar-prompt" data-destino="texto-prompt">📋 Copiar texto</button>
+            <span class="estado" role="status" aria-live="polite" data-estado></span>
+        </p>
+        <p th:if="${@environment.getProperty('k12.guardado.habilitado') == 'true'}">¿Ya te gusta cómo quedó la clase? Escríbele <strong>guardar</strong> a tu
+            asistente y lleva el resultado a <a th:href="@{/guardar}">Guardar clase</a>.</p>
+    </section>
+</main>
+
+<footer th:replace="~{fragmentos :: pie}"></footer>
+</body>
+</html>

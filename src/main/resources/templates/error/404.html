@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Página no encontrada')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra}"></header>
+<main id="contenido" tabindex="-1">
+    <h1>No encontramos esa página 🔍</h1>
+    <p>Puede que el enlace esté incompleto o mal escrito. Vuelve al inicio para ver todas las clases.</p>
+    <a class="boton boton-grande" th:href="@{/}">Volver al inicio</a>
+</main>
+<footer th:replace="~{fragmentos :: pie}"></footer>
+</body>
+</html>

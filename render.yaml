@@ -1,0 +1,8 @@
+# Blueprint de Render: permite crear el sitio con un solo clic desde GitHub.
+services:
+  - type: web
+    name: k12-docentes
+    runtime: docker
+    plan: free
+    healthCheckPath: /actuator/health
+    autoDeploy: true   # cada vez que subas cambios a GitHub, el sitio se actualiza

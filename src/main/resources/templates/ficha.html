@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Ficha: ' + ${leccion.titulo})}"></head>
+<body class="pagina-ficha">
+<header th:replace="~{fragmentos :: barra}"></header>
+
+<main id="contenido" tabindex="-1">
+    <p class="sin-imprimir">
+        <a th:href="@{/clases/{id}(id=${leccion.id})}">← Volver a la clase</a>
+        <button type="button" data-accion="imprimir">🖨️ Imprimir esta ficha</button>
+    </p>
+
+    <article class="hoja">
+        <h1 th:text="${leccion.ficha.titulo}">Título</h1>
+        <p class="datos-estudiante">Nombre: ______________________________ &nbsp; Fecha: ______________</p>
+        <p class="instrucciones" th:text="${leccion.ficha.instrucciones}">Instrucciones</p>
+
+        <!-- th:switch decide cómo se dibuja cada ítem según su tipo -->
+        <section th:each="item, estado : ${leccion.ficha.items}" th:switch="${item.tipo.name()}" class="item-ficha">
+            <h2 th:text="${estado.count} + '. ' + ${item.titulo}">Título</h2>
+
+            <div th:case="'DIBUJO'">
+                <p th:text="${item.consigna}"></p>
+                <div class="cuadro-dibujo" aria-label="Espacio para dibujar" role="img"></div>
+            </div>
+
+            <div th:case="'TABLA'">
+                <p th:text="${item.consigna}"></p>
+                <table class="tabla-ficha">
+                    <thead><tr><th th:each="col : ${item.opciones}" scope="col" th:text="${col}">Col</th></tr></thead>
+                    <tbody>
+                    <tr><td th:each="col : ${item.opciones}">&nbsp;</td></tr>
+                    <tr><td th:each="col : ${item.opciones}">&nbsp;</td></tr>
+                    <tr><td th:each="col : ${item.opciones}">&nbsp;</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div th:case="'CASILLAS'">
+                <p th:text="${item.consigna}"></p>
+                <ul class="lista-casillas"><li th:each="o : ${item.opciones}">☐ <span th:text="${o}">Opción</span></li></ul>
+            </div>
+
+            <div th:case="*">
+                <p class="completar" th:text="${item.consigna}"></p>
+            </div>
+        </section>
+    </article>
+</main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Guardar clase')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra}"></header>
+
+<main id="contenido" tabindex="-1">
+    <h1>Guardar una clase</h1>
+    <p class="lead">Guarda la clase que creaste con tu asistente de IA. Aparecerá en el inicio junto a las demás,
+        con su ficha para imprimir.</p>
+
+    <ol class="pasos">
+        <li>Arma tu texto en el <a th:href="@{/generador}">Generador</a> y pégalo en tu asistente de IA.</li>
+        <li>Cuando la clase te guste, escríbele <strong>guardar</strong>. Te dará un bloque de texto.</li>
+        <li>Copia ese bloque, pégalo aquí y presiona <strong>Guardar clase</strong>.</li>
+    </ol>
+
+    <div class="aviso">
+        <p><strong>Cuida la privacidad:</strong> podrán verla todas las personas que entren al sitio. Comprueba que no
+            tenga nombres ni diagnósticos de estudiantes.</p>
+    </div>
+
+    <div class="aviso" role="alert" th:if="${error != null}">
+        <p><strong>No pudimos guardar la clase.</strong> <span th:text="${error}">Motivo</span>.</p>
+        <p>Puedes copiarle este mensaje a tu asistente de IA para que la corrija.</p>
+    </div>
+
+    <form method="post" th:action="@{/guardar}" class="formulario">
+        <label>Texto de la clase
+            <textarea name="clase" rows="16" required spellcheck="false" th:text="${clase}"></textarea>
+        </label>
+        <button type="submit" class="boton boton-grande">💾 Guardar clase</button>
+    </form>
+</main>
+
+<footer th:replace="~{fragmentos :: pie}"></footer>
+</body>
+</html>

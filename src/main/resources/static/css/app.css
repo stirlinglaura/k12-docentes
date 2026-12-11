@@ -1,0 +1,203 @@
+/* =========================================================
+   Clases K12 · estilos
+   Ideas de diseño: letra grande y legible, colores cálidos con buen
+   contraste (texto oscuro sobre fondo claro), bordes redondeados,
+   foco visible para quien usa teclado, y versión de impresión limpia.
+   ========================================================= */
+
+:root {
+  --tam-base: 18px;          /* app.js lo cambia con los botones A− / A+ */
+  --fondo: #fffaf1;
+  --papel: #ffffff;
+  --tinta: #1f2937;
+  --tinta-suave: #4b5563;
+  --primario: #0f766e;       /* verde azulado: texto blanco encima = contraste alto */
+  --primario-oscuro: #0b5a54;
+  --acento: #fde68a;
+  --borde: #d6d3d1;
+  --aviso: #fff4cc;
+  --radio: 14px;
+}
+
+/* Modo alto contraste: se activa agregando la clase "alto-contraste" al <html> */
+html.alto-contraste {
+  --fondo: #000000;
+  --papel: #000000;
+  --tinta: #ffffff;
+  --tinta-suave: #f1f5f9;
+  --primario: #ffe600;
+  --primario-oscuro: #ffffff;
+  --acento: #1e1e1e;
+  --borde: #ffffff;
+  --aviso: #1a1a1a;
+}
+html.alto-contraste .boton,
+html.alto-contraste button { color: #000; }
+
+* { box-sizing: border-box; }
+
+html { font-size: var(--tam-base); }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main { max-width: 62rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+main:focus { outline: none; }
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0.5rem 0; }
+h2 { font-size: 1.5rem; margin-top: 2.5rem; padding-bottom: 0.25rem; border-bottom: 3px solid var(--acento); }
+h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+a { color: var(--primario-oscuro); }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0.3rem 0; }
+
+/* Foco visible: imprescindible para navegar con teclado */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 4px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+/* ---------- Barra superior ---------- */
+.barra { background: var(--papel); border-bottom: 2px solid var(--borde); position: sticky; top: 0; z-index: 10; }
+.barra-interna { max-width: 62rem; margin: 0 auto; padding: 0.5rem 1rem; display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+.marca { font-weight: 800; font-size: 1.2rem; text-decoration: none; color: var(--tinta); }
+.barra nav { display: flex; gap: 1rem; flex: 1; }
+.barra nav a { font-weight: 600; }
+.ajustes { display: flex; gap: 0.4rem; }
+.salto { position: absolute; left: -999px; top: 0; background: var(--acento); color: #000; padding: 0.5rem 1rem; z-index: 20; }
+.salto:focus { left: 0; }
+
+/* ---------- Botones ---------- */
+button, .boton {
+  font: inherit;
+  font-weight: 600;
+  background: var(--primario);
+  color: #fff;
+  border: 2px solid var(--primario);
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  min-height: 44px;           /* tamaño mínimo cómodo para dedos y tablets */
+}
+button:hover, .boton:hover { background: var(--primario-oscuro); border-color: var(--primario-oscuro); }
+.ajustes button { background: var(--papel); color: var(--tinta); border-color: var(--borde); padding: 0.3rem 0.8rem; }
+html.alto-contraste .ajustes button { color: #fff; }
+html.alto-contraste .ajustes button[aria-pressed="true"] { background: #ffe600; color: #000; }
+.boton-grande { font-size: 1.15rem; padding: 0.7rem 1.5rem; }
+
+/* ---------- Inicio ---------- */
+.heroe { background: var(--acento); border-radius: var(--radio); padding: 2rem 1.5rem; margin-bottom: 1rem; }
+.heroe h1 { font-size: 2.4rem; }
+html.alto-contraste .heroe { border: 2px solid #fff; }
+.lead { font-size: 1.15rem; color: var(--tinta-suave); }
+
+.tarjetas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+.tarjeta { background: var(--papel); border: 2px solid var(--borde); border-radius: var(--radio); padding: 1.2rem; }
+.tarjeta h3 { margin: 0.3rem 0; }
+.icono { font-size: 2.4rem; }
+.icono-grande { font-size: 3.5rem; margin: 0; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; margin: 0.5rem 0; }
+.chips span { background: var(--acento); color: #1f2937; border-radius: 999px; padding: 0.1rem 0.7rem; font-size: 0.85rem; font-weight: 600; }
+html.alto-contraste .chips span { border: 1px solid #fff; color: #fff; background: #000; }
+
+.pasos li { margin: 0.6rem 0; }
+
+/* ---------- Página de clase ---------- */
+.encabezado-clase { text-align: center; }
+.pregunta-guia { font-size: 1.15rem; }
+.compartir { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin: 1rem 0; align-items: center; }
+.estado { font-weight: 600; }
+
+.indice { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0; }
+.indice a { background: var(--papel); border: 2px solid var(--borde); border-radius: 999px; padding: 0.25rem 0.8rem; text-decoration: none; font-weight: 600; }
+
+.destacado { font-size: 1.2rem; background: var(--acento); color: #1f2937; border-radius: var(--radio); padding: 0.8rem 1rem; }
+html.alto-contraste .destacado { color: #fff; border: 2px solid #fff; }
+.casillas { list-style: none; padding-left: 0; }
+.casillas li::before { content: "☐ "; }
+
+.aviso { background: var(--aviso); border-left: 8px solid #f59e0b; border-radius: 8px; padding: 0.5rem 1rem; margin: 1rem 0; }
+
+.vocabulario div { background: var(--papel); border: 2px solid var(--borde); border-radius: 10px; padding: 0.5rem 1rem; margin: 0.5rem 0; }
+.vocabulario dt { font-weight: 800; }
+.vocabulario dd { margin: 0.2rem 0 0; }
+
+.tabla-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--papel); }
+th, td { border: 2px solid var(--borde); padding: 0.5rem; text-align: left; vertical-align: top; font-size: 0.9rem; }
+thead th { background: var(--acento); color: #1f2937; }
+html.alto-contraste thead th { background: #222; color: #fff; }
+.celda-marca { text-align: center; font-size: 1.4rem; }
+.solo-lectores { position: absolute; left: -9999px; }
+.nota { color: var(--tinta-suave); font-size: 0.9rem; }
+
+.lectura { background: var(--papel); border: 3px dashed var(--primario); border-radius: var(--radio); padding: 1rem 1.5rem; font-size: 1.2rem; line-height: 1.9; }
+
+.diapositivas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; counter-reset: diap; }
+.diapositivas li { background: var(--papel); border: 2px solid var(--borde); border-radius: var(--radio); padding: 1rem; counter-increment: diap; }
+.diapositivas li::before { content: "Diapositiva " counter(diap); font-size: 0.8rem; font-weight: 700; color: var(--tinta-suave); }
+.diapositivas h3 { margin: 0.2rem 0; }
+.texto-diapositiva { font-size: 1.1rem; font-weight: 700; }
+
+.revisiones { list-style: none; padding: 0; }
+.rev { background: var(--papel); border: 2px solid var(--borde); border-left-width: 10px; border-radius: 8px; padding: 0.6rem 1rem; }
+.rev strong { display: block; }
+/* Cada tipo de revisión tiene su color Y un texto distinto (no depende solo del color) */
+.rev-hecho { border-left-color: #2563eb; }
+.rev-fuente { border-left-color: #7c3aed; }
+.rev-inclusion { border-left-color: #059669; }
+.rev-seguridad { border-left-color: #dc2626; }
+.rev-ensenanza { border-left-color: #d97706; }
+.rev-contexto { border-left-color: #0891b2; }
+
+/* ---------- Generador ---------- */
+.formulario { display: grid; gap: 1rem; }
+.formulario label { font-weight: 700; display: grid; gap: 0.3rem; }
+.formulario .fila { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; }
+input[type="text"], textarea {
+  font: inherit; padding: 0.6rem; border: 2px solid var(--tinta-suave); border-radius: 10px;
+  background: var(--papel); color: var(--tinta); width: 100%;
+}
+.prompt { font-family: Consolas, "Courier New", monospace; font-size: 0.85rem; line-height: 1.5; }
+.resultado { margin-top: 2rem; }
+
+/* ---------- Ficha imprimible ---------- */
+.hoja { background: #fff; color: #000; border: 2px solid var(--borde); border-radius: var(--radio); padding: 1.5rem; }
+.hoja h1 { text-align: center; }
+.hoja h2 { font-size: 1.15rem; margin-top: 1.2rem; border-bottom: 2px solid #999; }
+.hoja a { color: #000; }
+.cuadro-dibujo { height: 14rem; border: 3px solid #000; border-radius: 10px; }
+.tabla-ficha th, .tabla-ficha td { border: 2px solid #000; font-size: 1rem; color: #000; }
+.tabla-ficha tbody td { height: 2.6rem; }
+.tabla-ficha thead th { background: #eee; color: #000; }
+.lista-casillas { list-style: none; padding-left: 0; font-size: 1.1rem; }
+.completar { font-size: 1.15rem; line-height: 2.2; }
+.datos-estudiante { font-size: 1.1rem; }
+
+/* ---------- Pie ---------- */
+.pie { max-width: 62rem; margin: 0 auto; padding: 1rem; color: var(--tinta-suave); font-size: 0.9rem; border-top: 2px solid var(--borde); }
+
+/* ---------- Impresión: sin barras ni botones, texto negro sobre blanco ---------- */
+@media print {
+  .barra, .sin-imprimir, .compartir, .pie, .indice { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  html { font-size: 14px; }
+  main { max-width: none; padding: 0; }
+  .hoja { border: none; padding: 0; }
+  .tarjeta, .diapositivas li, .rev, .vocabulario div, table, tr { break-inside: avoid; }
+  h2 { break-after: avoid; }
+  a { color: #000; text-decoration: none; }
+}
+
+/* Respeta a quienes pidieron menos animaciones en su dispositivo */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
