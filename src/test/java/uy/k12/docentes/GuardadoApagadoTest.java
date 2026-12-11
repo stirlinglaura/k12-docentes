@@ -28,5 +28,8 @@ class GuardadoApagadoTest {
         mvc.perform(get("/guardar")).andExpect(status().isNotFound());
         mvc.perform(post("/guardar").param("clase", "{}")).andExpect(status().is4xxClientError());
         mvc.perform(get("/")).andExpect(content().string(not(containsString("Guardar clase"))));
+        mvc.perform(post("/generador").param("tema", "Animales"))
+                .andExpect(status().isOk())
+                .andExpect(content().string(not(containsString("ETAPA 3"))));
     }
 }

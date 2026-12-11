@@ -1,5 +1,6 @@
 package uy.k12.docentes.aplicacion;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
 /**
@@ -75,6 +76,13 @@ public class GeneradorPrompt {
             }
             """;
 
+    private final boolean guardadoHabilitado;
+
+    /** Si el sitio no permite guardar clases, el texto no le pide a la IA la versión para guardar. */
+    public GeneradorPrompt(@Value("${k12.guardado.habilitado}") boolean guardadoHabilitado) {
+        this.guardadoHabilitado = guardadoHabilitado;
+    }
+
     public String construir(DatosClase d) {
         // Cada dato pasa por limpiar(): recorta espacios, limita el largo y,
         // si quedó vacío, lo declara como supuesto.
@@ -143,7 +151,7 @@ public class GeneradorPrompt {
                 limpiar(d.necesidades()),
                 edad,
                 limpiar(d.duracion()),
-                limpiar(d.palabrasLectura())) + ETAPA_GUARDAR;
+                limpiar(d.palabrasLectura())) + (guardadoHabilitado ? ETAPA_GUARDAR : "");
     }
 
     /**

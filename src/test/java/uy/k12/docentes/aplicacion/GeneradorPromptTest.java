@@ -13,10 +13,19 @@ import org.junit.jupiter.api.Test;
  */
 class GeneradorPromptTest {
 
-    private final GeneradorPrompt generador = new GeneradorPrompt();
+    private final GeneradorPrompt generador = new GeneradorPrompt(true);
 
     private static DatosClase conTema(String tema) {
         return new DatosClase("", "", "", "", tema, "", "", "", "", "", "");
+    }
+
+    @Test
+    @DisplayName("Solo pide la versión para guardar si el sitio permite guardar")
+    void etapaGuardar() {
+        assertThat(new GeneradorPrompt(true).construir(DatosClase.ejemplo())).contains("ETAPA 3");
+        assertThat(new GeneradorPrompt(false).construir(DatosClase.ejemplo()))
+                .contains("ETAPA 2")
+                .doesNotContain("ETAPA 3", "guardar");
     }
 
     @Test

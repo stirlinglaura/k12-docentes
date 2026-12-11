@@ -105,7 +105,7 @@ class GuardarClaseTest {
     @Test
     @DisplayName("El ejemplo que el generador le da a la IA es una clase válida")
     void ejemploDelPromptEsValido() {
-        String prompt = new GeneradorPrompt().construir(DatosClase.ejemplo());
+        String prompt = new GeneradorPrompt(true).construir(DatosClase.ejemplo());
 
         // El texto completo tiene "{" solo en el ejemplo, así que el conversor lo encuentra
         assertThat(conversor.desdeTexto(prompt).id()).isEqualTo("ejemplo-de-clase");
