@@ -1,6 +1,6 @@
 # 🍎 Clases K12 · sitio para docentes de primaria
 
-Hecho por **LST**.
+<sub>Hecho por Laura Stirling (LST)</sub>
 
 Sitio web hecho con **Java 21 + Spring Boot 3.5 + Thymeleaf**. Muestra clases listas para usar
 (plan de 50 minutos, actividad, lectura para niños, diapositivas, ficha imprimible, lista de cotejo,
@@ -100,6 +100,6 @@ plan gratuito borra los archivos en cada reinicio.
 
 ## 7. Autoría
 
-Proyecto creado por **LST**.
+Proyecto creado por **Laura Stirling (LST)**.
 
 MIT License
