@@ -95,3 +95,4 @@ plan gratuito borra los archivos en cada reinicio.
   (alineación con el programa de ANEP, definiciones, ejemplos locales, seguridad).
 - **Pendiente:** el proyecto no se compiló en el entorno donde se escribió (sin acceso a Maven Central);
   `mvn test` es el primer paso para validarlo.
+MIT License
